@@ -288,6 +288,14 @@ footer {
         grid-row: 1/2;
     }
 
+    .contact span {
+        display: block;
+    }
+
+    .contact .separator {
+        display: none;
+    }
+
     .social-media-list {
         width: 100%;
         grid-template-columns: 1fr;
