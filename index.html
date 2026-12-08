@@ -10,13 +10,14 @@
 <body>
     <div class="container">
         <header>
-            <h1>Jaana Disko</h1>
+            <h1><span id="fName"></span> <span id="lName"></span></h1>
             <p class="job-title">Logistik</p>
 
             <ul class="contacts">
-                <li><i class="fa-regular fa-envelope"></i> jaana.disko@email.ee</li>
+                <li><i class="fa-regular fa-envelope"></i> <span class="email"></span></li>
                 <li><i class="fa-solid fa-phone"></i> +372 5555 5555</li>
                 <li><i class="fa-solid fa-location-dot"></i> Tallinn, Eesti</li>
+                <li><i class="fa-solid fa-user"></i> Vanus: <span id="age"></span></li>
             </ul>
         </header>
 
@@ -77,22 +78,12 @@
 
                 <div class="skills-list">
                     <h3 class="skills-title">Oskused</h3>
-                    <ul>
-                        <li>Fleet Complete</li>
-                        <li>MS Excel, Word</li>
-                        <li>Veodokumendid (CMR)</li>
-                        <li>Meeskonnatöö</li>
-                    </ul>
+                    <ul id="skills"></ul>
                 </div>
 
                 <div class="languages-list">
                     <h3 class="skills-title">Keeled ja load</h3>
-                    <ul>
-                        <li>Eesti keel – emakeel</li>
-                        <li>Inglise keel – B2</li>
-                        <li>Keel 3</li>
-                        <li>B-kategooria juhiluba</li>
-                    </ul>
+                    <ul id="languages"></ul>
                 </div>
             </div>
 
@@ -102,7 +93,7 @@
 
         <footer>
             <div class="contact">
-                <p>Kontakt: <span>jaana.disko@email.ee</span> <span class="separator">|</span> <span>+372 5555 5555</span></p>
+                <p>Kontakt: <span class="email"></span> <span class="separator">|</span> <span>+372 5555 5555</span></p>
             </div>
 
             <div class="social-media">

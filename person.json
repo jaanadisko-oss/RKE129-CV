@@ -1,0 +1,18 @@
+{
+    "fName": "Jaana",
+    "lName": "Disko",
+    "age": 30,
+    "email": "jaana.disko@email.ee",
+    "skills": [
+        "Fleet Complete",
+        "MS Excel, Word",
+        "Veodokumendid (CMR)",
+        "Meeskonnatöö"
+    ],
+    "languages": [
+        "Eesti keel – emakeel",
+        "Inglise keel – B2",
+        "Keel 3",
+        "B-kategooria juhiluba"
+    ]
+}
